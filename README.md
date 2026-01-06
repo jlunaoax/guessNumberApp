@@ -1,2 +1,2 @@
 # guessNumberApp
-React-Native guessNumberApp
+React-Native expo guessNumberApp
